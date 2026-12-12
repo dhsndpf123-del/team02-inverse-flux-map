@@ -1,0 +1,56 @@
+{
+  "angle_degrees": 0,
+  "samples": 715452,
+  "validation_samples": 5000,
+  "test_samples": 5000,
+  "split_seed": 123,
+  "alpha": 0.11518534624344205,
+  "beta": 1.2117972508459112,
+  "condition_number": 10.520411583299847,
+  "eta": 0.8252205550903311,
+  "initial_distance": 5.059262388133378,
+  "initial_gap": 1.9654270722487508,
+  "initial_loss": 2.0469204612278293,
+  "optimum_loss": 0.08149338897869567,
+  "target_gap": 0.001,
+  "first_analytical_update": 32,
+  "first_actual_update": 32,
+  "guaranteed_updates": 38,
+  "gap_at_previous_update": 0.0011589231132394795,
+  "gap_at_target_update": 0.000937779677152556,
+  "seconds_to_target": 0.21821640000052867,
+  "cpu": "Intel(R) Core(TM) i5-14600KF",
+  "blas_threads": 1,
+  "blas_backends": [
+    {
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "mkl_rt",
+      "version": "2025.0-Product",
+      "threading_layer": "intel"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 14,
+      "prefix": "libiomp",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 20,
+      "prefix": "libiomp",
+      "version": null
+    }
+  ],
+  "timing_scope": "Full-batch gradient updates and post-update losses; excludes setup, warm-up, and file I/O."
+}

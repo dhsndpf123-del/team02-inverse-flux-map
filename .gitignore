@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local experiment runs and personal MATLAB artifacts
+/runs/
+/C_Training/C1_LOSS/
+/C_Training/C2_PARAMETERS/
+/C_Training/C3_SUMMARY/
+/C_Training/C4_Optimizer_Comparison/
+/D_Inference/D2_Theta0_Validation/
+slprj/
+*.asv
+*.slxc
+*.log
+
+# Data and parameters supplied by the team through an approved channel
+*.mat
+*.pth
+*.pt
+*.aedt
+*.aedtresults/
+*.zip
+/A_FEA_Dataprocess/thetarm_*/A2_Tabfile/
+/A_FEA_Dataprocess/thetarm_*/A3_DenseFEA_Result/
+
